@@ -1,0 +1,17 @@
+one:
+  club: one
+  name: Court 1
+  surface: grass
+  position: 1
+
+two:
+  club: one
+  name: Court 2
+  surface: hard
+  position: 2
+
+three:
+  club: two
+  name: Main Court
+  surface: clay
+  position: 1

@@ -1,0 +1,9 @@
+one:
+  user: one
+  club: one
+  role: 1
+
+two:
+  user: two
+  club: two
+  role: 0

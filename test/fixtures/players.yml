@@ -1,0 +1,17 @@
+one:
+  club: one
+  user: one
+  first_name: Alice
+  last_name: Smith
+  gender: 0
+  grade_level: one
+  plus_minus: 0
+
+two:
+  club: two
+  user: two
+  first_name: Bob
+  last_name: Jones
+  gender: 0
+  grade_level: three
+  plus_minus: 1
